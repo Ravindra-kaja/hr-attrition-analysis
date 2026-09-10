@@ -30,7 +30,7 @@ demographics, compensation, satisfaction scores, and tenure. See `HR_Attrition_D
 - `dashboard_screenshot.png` — Power BI dashboard preview
 
 ## Power BI Dashboard
-*(add a screenshot here once you've built it, plus a one-line description of what it shows)*
+
 
 ## How to Run
 1. Load `HR_Attrition_Data.csv` into MySQL/PostgreSQL and run `HR_Attrition_SQL_Queries.sql`
